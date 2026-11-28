@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#006a4e">
+  <meta name="description" content="বাংলাদেশের জন্য আধুনিক বাংলা সুডোকু গেম।">
+  <title>সুডোকু বাংলাদেশ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-shape shape-one"></div>
+  <div class="background-shape shape-two"></div>
+
+  <header class="header">
+    <a href="#" class="brand" aria-label="সুডোকু বাংলাদেশ">
+      <span class="brand-grid" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </span>
+      <span>
+        <strong>সুডোকু</strong>
+        <small>বাংলাদেশ</small>
+      </span>
+    </a>
+
+    <button class="theme-button" id="themeButton" type="button" aria-label="থিম পরিবর্তন করুন">
+      <span id="themeIcon">☾</span>
+    </button>
+  </header>
+
+  <main class="main-layout">
+    <section class="hero">
+      <div class="badge"><span></span> প্রতিদিন নতুন চ্যালেঞ্জ</div>
+      <h1>মনোযোগ বাড়ান,<br><em>সুডোকু খেলুন।</em></h1>
+      <p>
+        বাংলাদেশের খেলোয়াড়দের জন্য তৈরি একটি আধুনিক, দ্রুত এবং সম্পূর্ণ বাংলা সুডোকু অভিজ্ঞতা।
+      </p>
+
+      <div class="features">
+        <article>
+          <div>✓</div>
+          <span><strong>চারটি কঠিনতা</strong><small>সহজ থেকে এক্সপার্ট</small></span>
+        </article>
+        <article>
+          <div>↻</div>
+          <span><strong>অটো সেভ</strong><small>প্রগতি হারাবে না</small></span>
+        </article>
+        <article>
+          <div>⚡</div>
+          <span><strong>মোবাইল ফ্রেন্ডলি</strong><small>সব স্ক্রিনে সুন্দর</small></span>
+        </article>
+      </div>
+
+      <div class="daily-card">
+        <div>
+          <small>আজকের লক্ষ্য</small>
+          <strong>একটি পাজল সম্পন্ন করুন</strong>
+        </div>
+        <span class="flag-dot" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="game-card">
+      <div class="game-top">
+        <div>
+          <span class="label">কঠিনতা নির্বাচন করুন</span>
+          <div class="difficulty" id="difficultyButtons">
+            <button data-level="easy">সহজ</button>
+            <button data-level="medium" class="active">মাঝারি</button>
+            <button data-level="hard">কঠিন</button>
+            <button data-level="expert">এক্সপার্ট</button>
+          </div>
+        </div>
+        <button class="new-game" id="newGameButton" type="button">↻ নতুন গেম</button>
+      </div>
+
+      <div class="stats">
+        <div><small>সময়</small><strong id="timer">০০:০০</strong></div>
+        <div><small>ভুল</small><strong><span id="mistakes">০</span>/৩</strong></div>
+        <div><small>ইঙ্গিত</small><strong id="hints">৩</strong></div>
+        <div class="progress-stat">
+          <small>অগ্রগতি</small>
+          <strong id="progressText">০%</strong>
+          <span><i id="progressBar"></i></span>
+        </div>
+      </div>
+
+      <div class="board-wrapper">
+        <div id="board" class="board" role="grid" aria-label="সুডোকু বোর্ড"></div>
+        <div class="pause-screen" id="pauseScreen" hidden>
+          <button id="resumeButton" type="button">▶ খেলা চালিয়ে যান</button>
+        </div>
+      </div>
+
+      <div class="number-pad" id="numberPad">
+        <button data-number="1">১</button>
+        <button data-number="2">২</button>
+        <button data-number="3">৩</button>
+        <button data-number="4">৪</button>
+        <button data-number="5">৫</button>
+        <button data-number="6">৬</button>
+        <button data-number="7">৭</button>
+        <button data-number="8">৮</button>
+        <button data-number="9">৯</button>
+      </div>
+
+      <div class="actions">
+        <button id="undoButton" type="button"><b>↶</b><span>ফিরিয়ে নিন</span></button>
+        <button id="eraseButton" type="button"><b>⌫</b><span>মুছুন</span></button>
+        <button id="notesButton" type="button"><b>✎</b><span>নোট</span><small id="notesState">বন্ধ</small></button>
+        <button id="hintButton" type="button"><b>◇</b><span>ইঙ্গিত</span></button>
+        <button id="pauseButton" type="button"><b>Ⅱ</b><span>বিরতি</span></button>
+      </div>
+
+      <p class="tip">কম্পিউটারে ১–৯, Backspace এবং অ্যারো কী ব্যবহার করতে পারেন।</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> সুডোকু বাংলাদেশ</span>
+    <span>প্রতিদিন খেলুন, মনকে সক্রিয় রাখুন</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-backdrop" id="modal" hidden>
+    <div class="modal">
+      <div class="modal-icon">★</div>
+      <small>অভিনন্দন</small>
+      <h2 id="modalTitle">পাজল সম্পন্ন!</h2>
+      <p id="modalText">আপনি সফলভাবে পাজলটি শেষ করেছেন।</p>
+      <div class="modal-stats">
+        <div><small>সময়</small><strong id="finalTime">০০:০০</strong></div>
+        <div><small>ভুল</small><strong id="finalMistakes">০</strong></div>
+        <div><small>কঠিনতা</small><strong id="finalLevel">মাঝারি</strong></div>
+      </div>
+      <button id="playAgainButton" type="button">আরেকটি পাজল খেলুন</button>
+      <button class="secondary" id="closeModalButton" type="button">বোর্ড দেখুন</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
